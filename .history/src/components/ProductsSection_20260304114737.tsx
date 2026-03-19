@@ -1,0 +1,1 @@
+i want breif description for every product to dispaly and for trust and give the colour yellow for Recommend optioni want breif description for every product to dispaly and for trust and give the colour yellow for Recommend option
