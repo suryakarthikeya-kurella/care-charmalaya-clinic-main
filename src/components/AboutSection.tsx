@@ -74,7 +74,7 @@ const AboutSection = () => (
             </p>
 
             <p className="text-sm text-muted-foreground mt-3 leading-relaxed max-w-lg">
-              With over <strong>9 years of clinical experience</strong>, Dr. M.Bhargavi
+              With over <strong>5 years of clinical experience</strong>, Dr. M.Bhargavi
               has successfully treated more than <strong>45,000 patients</strong>.
               Specializing in acne treatment, pigmentation care, hair restoration,
               and advanced dermatological laser procedures.
@@ -185,7 +185,7 @@ const AboutSection = () => (
 
         <div className="grid md:grid-cols-4 gap-6 text-center">
           {[
-            { year: "2016", title: "Hospital Founded" },
+            { year: "2017", title: "Hospital Founded" },
             { year: "2019", title: "Advanced Laser Technology" },
             { year: "2021", title: "25,000+ Patients Treated" },
             { year: "2025", title: "Leading Dermatology Center" },

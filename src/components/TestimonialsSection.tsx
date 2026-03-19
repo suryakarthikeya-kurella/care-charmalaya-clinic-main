@@ -1,7 +1,7 @@
 import { Star } from "lucide-react";
 
 const testimonials = [
-  { name: "Priya S.", text: "My acne cleared completely in 3 months. Dr. Charmalaya's approach is gentle yet effective. Highly recommended!", rating: 5 },
+  { name: "Priya S.", text: "My acne cleared completely in just 3 months at CareCharmalaya. The approach is gentle yet highly effective. I’m very happy with the results and would highly recommend this treatment!", rating: 5 },
   { name: "Rahul M.", text: "The PRP treatment for hair fall gave amazing results. Professional staff and hygienic environment.", rating: 5 },
   { name: "Anjali R.", text: "Best dermatology clinic! The laser treatment for pigmentation worked wonders on my skin.", rating: 5 },
   { name: "Kiran P.", text: "Excellent care and follow-up. The doctor-recommended products are genuinely effective.", rating: 5 },
